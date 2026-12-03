@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>公司介绍｜把 AI 变成你公司的生产力</title>
+<meta name="description" content="我们帮你把豆包、DeepSeek 这些 AI，变成你公司的生产力。">
+<style>
+  :root{
+    --ink:#1d2433;--muted:#5b6475;--line:#e4e8ef;--bg:#f6f8fb;--card:#fff;
+    --brand:#2459d6;--brand-soft:#eaf0fd;--accent:#f0a020;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px}
+  .wrap{max-width:920px;margin:0 auto;padding:0 22px}
+  header.hero{background:linear-gradient(135deg,#183c99 0%,#2459d6 60%,#3f7bf0 100%);color:#fff;padding:72px 0 64px}
+  .hero .tag{display:inline-block;font-size:13px;letter-spacing:.1em;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:999px;margin-bottom:18px}
+  .hero h1{font-size:clamp(28px,5vw,42px);line-height:1.35;margin:0 0 16px;font-weight:700}
+  .hero p{font-size:18px;opacity:.92;margin:0;max-width:640px}
+  nav.toc{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;white-space:nowrap}
+  nav.toc a{color:var(--muted);text-decoration:none;font-size:14px;padding:12px 12px}
+  nav.toc a:hover{color:var(--brand)}
+  section{padding:52px 0 8px}
+  h2{font-size:26px;margin:0 0 20px;display:flex;align-items:center;gap:12px}
+  h2 .num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fff;font-size:16px;flex-shrink:0}
+  h3{font-size:19px;margin:0 0 8px}
+  p{margin:0 0 14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin-bottom:16px}
+  .highlight{background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:8px;padding:16px 20px;margin:18px 0;font-size:17px}
+  ul.dots{margin:8px 0 16px;padding-left:0;list-style:none}
+  ul.dots li{position:relative;padding-left:22px;margin:6px 0}
+  ul.dots li::before{content:"";position:absolute;left:4px;top:.72em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .step-label{font-size:13px;color:var(--brand);font-weight:600;letter-spacing:.08em;margin-bottom:4px}
+  .note{color:var(--muted);font-size:15px}
+  .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+  .cases .card{margin:0}
+  .cases .icon{font-size:28px;line-height:1;margin-bottom:10px}
+  .more{margin-top:16px;background:#fff8ea;border:1px dashed #f0c060;border-radius:12px;padding:14px 18px;font-size:15px;color:#6b5320}
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f0f3f8;font-size:15px;color:var(--muted);font-weight:600}
+  tr:last-child td{border-bottom:none}
+  td:first-child{font-weight:600;width:32%}
+  .faq .q{font-weight:700;margin-bottom:6px}
+  .faq .q::before{content:"问";display:inline-block;background:var(--brand);color:#fff;font-size:13px;border-radius:6px;padding:0 7px;margin-right:8px}
+  .faq .a::before{content:"答";display:inline-block;background:var(--accent);color:#fff;font-size:13px;border-radius:6px;padding:0 7px;margin-right:8px}
+  .contact{background:linear-gradient(135deg,#183c99,#2459d6);color:#fff;border-radius:16px;padding:32px 30px;margin:20px 0 0}
+  .contact h2{color:#fff}
+  .contact dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;margin:0}
+  .contact dt{opacity:.8}
+  .contact dd{margin:0;font-weight:600}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:40px 0 48px}
+  @media (max-width:600px){
+    .card{padding:20px}
+    td:first-child{width:38%}
+    th,td{padding:12px}
+  }
+  @media print{
+    nav.toc{display:none}
+    body{background:#fff}
+    header.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">【公司名称】· 公司介绍</span>
+    <h1>我们帮你把豆包、DeepSeek 这些 AI，<br>变成你公司的生产力。</h1>
+    <p>你的规矩、你的流程、你的分工，原样教给 AI，让它真正替你干活。</p>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="wrap">
+    <a href="#why">为什么没用起来</a>
+    <a href="#what">我们做什么</a>
+    <a href="#cases">能做的事</a>
+    <a href="#us">为什么找我们</a>
+    <a href="#faq">常见问题</a>
+    <a href="#contact">联系我们</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="why">
+    <h2><span class="num">1</span>AI 早就有了，为什么你公司还没用起来？</h2>
+    <p>豆包、DeepSeek 这些 AI 你可能早就用过，很多还是免费的。可是回头看看，公司里的报销、审批、单据、纪要，还是靠人一件一件地做。</p>
+    <div class="highlight">问题不在 AI 不够聪明，而在<strong>没人把你公司的规矩告诉它</strong>。</div>
+    <div class="card">
+      <p>举个例子：你把 10 张的士票丢给豆包，它能直接分好类，再提交到钉钉吗？<strong>做不到。</strong>因为它不知道：</p>
+      <ul class="dots">
+        <li>你常驻深圳，深圳以外的票才算出差；</li>
+        <li>合肥和青岛是同一趟出差，还是分开去的；</li>
+        <li>每笔报销要先对上哪一项预算：出差、送礼、商务还是行政采购；</li>
+        <li>哪些票能抵扣增值税，哪些要计入成本。</li>
+      </ul>
+      <p style="margin:0">这些规矩都在你和你员工的脑子里，AI 不知道。<strong>我们做的就是这件事：把你公司的规矩、流程和岗位分工教给 AI，让它真正干活。</strong></p>
+    </div>
+  </section>
+
+  <section id="what">
+    <h2><span class="num">2</span>我们做什么</h2>
+    <div class="steps">
+      <div class="card">
+        <div class="step-label">第一步</div>
+        <h3>把你的管理方式搬到 AI 上</h3>
+        <p>你最清楚怎么管人、怎么跑流程。我们会花一个多月深入了解你的业务，把公司的规章、流程和岗位分工原样搬到一支 AI 团队上：报销的归报销，审批的归审批，各管各的事。</p>
+        <p style="margin:0"><strong>你现有的做法不用改。</strong>以前买软件，常常是人去迁就软件；现在是 AI 照你的规矩办事。</p>
+      </div>
+      <div class="card">
+        <div class="step-label">第二步</div>
+        <h3>帮你把团队补齐</h3>
+        <p style="margin:0">很多中小企业只有十几个人，有些岗位没人管，有些岗位一个人兼了好几份活。我们会结合你的规模给出建议，比如“运营岗最好拆成三个角色”，帮你把团队和能力补齐。采不采纳，由你决定。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <h2><span class="num">3</span>我们能帮你做的事（举例）</h2>
+    <div class="cases">
+      <div class="card">
+        <div class="icon">🧾</div>
+        <h3>报销：把票交上来就行</h3>
+        <p style="margin:0">员工只管把票交上来。哪张算出差、哪张算加班、对应哪项预算、能不能抵税，AI 按你公司的规矩分好，再提交审批。</p>
+      </div>
+      <div class="card">
+        <div class="icon">✅</div>
+        <h3>审批和投标前的“摸底”</h3>
+        <p>多少金额以内的单子，按公司规定由 AI 助理直接审批；超过的，按老板的要求把财务信息整理好再送上来。</p>
+        <p style="margin:0">投标前想知道业主有没有实力、会不会欠钱？工商、法院、被执行人这些公开信息，AI 帮你一次汇总好。</p>
+      </div>
+      <div class="card">
+        <div class="icon">🎙️</div>
+        <h3>开会不用再有人记纪要</h3>
+        <p style="margin:0">用手机录音，会后自动整理成纪要，结论和待办都列清楚，直接发给参会的人。</p>
+      </div>
+    </div>
+    <div class="more"><strong>更多例子：</strong>发货单据整理、数据收集汇总、软件开发团队（产品、设计、开发、测试分工协作）等。只要是有规矩可循、不需要当面和人打交道的工作，大多都可以交给 AI 团队。</div>
+  </section>
+
+  <section id="us">
+    <h2><span class="num">4</span>为什么找我们</h2>
+    <table>
+      <thead><tr><th>你关心的</th><th>我们的做法</th></tr></thead>
+      <tbody>
+        <tr><td>公司的资料安不安全</td><td>资料放在你公司自己的电脑上，不用上传到别人的服务器</td></tr>
+        <tr><td>谁能看到什么</td><td>每个 AI 只看得到自己岗位的东西，做设计的打听不到财务数据；合同这类共用资料可以按需开放</td></tr>
+        <tr><td>会不会很难用</td><td>设置和维护都由我们负责，你和员工不用碰任何技术操作</td></tr>
+        <tr><td>要不要改现在的做法</td><td>不用，照你现有的规矩和分工来</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="faq" class="faq">
+    <h2><span class="num">5</span>常见问题</h2>
+    <div class="card">
+      <p class="q">市面上已经有现成的 AI 机器人，每月几百块，我自己用不行吗？</p>
+      <p class="a">可以，你觉得好用就先去试一个月。你自己能用起来，就不用找我们；用不起来，才是我们的作用。</p>
+      <p class="note" style="margin:0">就像招人一样，面试时什么都会，来了以后干不好的情况，谁都遇到过。AI 也一样：工具摆在那里，能不能变成你公司的生产力，要看有没有人把你的规矩交给它、把活儿安排明白。</p>
+    </div>
+    <div class="card">
+      <p class="q">多久能用上？</p>
+      <p class="a" style="margin:0">一般需要一个多月深入了解你的业务，之后 AI 团队就按你的规矩开始干活。</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>联系我们</h2>
+      <dl>
+        <dt>联系人</dt><dd>【待补充】</dd>
+        <dt>电话 / 微信</dt><dd>【待补充】</dd>
+        <dt>邮箱</dt><dd>【待补充】</dd>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer>© 【公司名称】 · 把 AI 变成你公司的生产力</footer>
+
+</body>
+</html>
