@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>公司介绍｜我们卖的不是 AI 工具，是 AI 落地解决方案</title>
-<meta name="description" content="我们帮你把豆包、DeepSeek 这些 AI 工具，变成你公司的生产力。">
+<meta name="description" content="帮中小企业把 AI 落到生意里：开源节流，让公司更值钱。">
 <style>
   :root{
     --ink:#1d2433;--muted:#5b6475;--line:#e4e8ef;--bg:#f6f8fb;--card:#fff;
@@ -85,6 +85,42 @@
   .kt.sm{flex-shrink:0}
   .acct{margin:12px 0 0;background:#ecfdf3;border-radius:8px;padding:10px 14px;font-size:15px;color:#14532d}
   @media (max-width:600px){.ba{grid-template-columns:1fr}.ks{grid-template-columns:1fr}}
+
+  .eyebrow{font-size:13px;letter-spacing:.12em;color:var(--brand);font-weight:700;margin-bottom:6px}
+  h2 .num{width:auto;padding:0 10px}
+  .big{font-size:clamp(24px,4vw,32px);font-weight:800;text-align:center;margin:8px 0 22px}
+  .big em{font-style:normal;color:var(--brand)}
+  .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .tri .card{margin:0;text-align:center}
+  .tri .tag{display:inline-block;color:#fff;font-weight:700;border-radius:6px;padding:2px 12px;font-size:14px;margin-top:6px}
+  .g{background:#16a34a}.b{background:var(--brand)}.o{background:var(--accent)}
+  .ladder{display:flex;flex-direction:column;gap:8px;max-width:720px;margin:0 auto}
+  .rung{display:grid;grid-template-columns:90px 160px 1fr;align-items:center;border-radius:12px;padding:14px 18px;background:#fff;border:1px solid var(--line)}
+  .rung .lv{font-size:13px;color:var(--muted);font-weight:700}
+  .rung .nm{font-size:19px;font-weight:800}
+  .rung:nth-child(1){background:#183c99;color:#fff;border:none;margin:0 0}
+  .rung:nth-child(1) .lv{color:#c9d6f7}
+  .rung:nth-child(2){background:var(--brand-soft);margin:0 30px}
+  .rung:nth-child(3){margin:0 60px}
+  .rung:nth-child(4){background:#f1f2f5;margin:0 90px}
+  .gaps{counter-reset:g;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .gaps li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;counter-increment:g}
+  .gaps li::before{content:"缺口 " counter(g);display:block;font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.08em;margin-bottom:4px}
+  .forms{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .forms .card{margin:0}
+  .forms .rep{margin-top:10px;font-size:14px;color:var(--muted)}
+  .flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 18px}
+  .flow span{background:var(--brand);color:#fff;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+  .flow i{color:var(--brand);font-style:normal;font-weight:700}
+  .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:16px}
+  .bot{background:#f4f1ff;border:1px solid #ddd3ff;border-radius:12px;padding:14px 16px}
+  .bot b{color:#5b3fd6;display:block;margin-bottom:2px}
+  .bot p{margin:0;font-size:14px;color:#4b5563}
+  .human{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:10px;padding:14px 18px;margin-bottom:12px}
+  .pill{display:inline-block;font-size:13px;font-weight:700;color:#fff;border-radius:6px;padding:2px 10px;vertical-align:middle;margin-left:8px}
+  .acct{margin:12px 0 0;background:#ecfdf3;border-radius:8px;padding:12px 16px;font-size:15px;color:#14532d}
+  .principle{text-align:center;font-size:20px;font-weight:800;color:var(--brand);background:var(--brand-soft);border-radius:12px;padding:16px;margin:16px 0 0}
+  @media (max-width:700px){.tri,.gaps,.forms{grid-template-columns:1fr}.rung{grid-template-columns:70px 1fr;margin:0!important}.rung>div:last-child{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -93,107 +129,171 @@
   <div class="wrap">
     <span class="tag">【公司名称】· 公司介绍</span>
     <h1>我们卖的不是 AI 工具，<br>是 AI 落地解决方案。</h1>
-    <p>豆包、DeepSeek 这些工具人人都有。我们把 AI 落到你公司接单、出图、交付这些核心环节里，帮你<strong style="color:#ffc95c">开源节流</strong>：多接单，少花冤枉钱。</p>
+    <p>帮中小企业把 AI 落到生意里：<strong style="color:#ffc95c">开源节流，让公司更值钱。</strong></p>
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#why">为什么没用起来</a>
-    <a href="#what">工具 vs 落地</a>
-    <a href="#cases">开源节流</a>
+    <a href="#value">公司价值</a>
+    <a href="#relation">开源节流与降本增效</a>
+    <a href="#gap">为什么没用起来</a>
+    <a href="#solution">落地解决方案</a>
+    <a href="#forms">两种形态</a>
+    <a href="#grip1">抓手一：获客成交</a>
+    <a href="#grip2">抓手二：老板助理</a>
+    <a href="#expand">扩展到全公司</a>
     <a href="#safe">为什么放心</a>
     <a href="#start">怎么开始</a>
-    <a href="#contact">联系我们</a>
   </div>
 </nav>
 
 <main class="wrap">
 
-  <section id="why">
-    <h2><span class="num">1</span>AI 工具早就有了，为什么还没变成你公司的生产力？</h2>
-    <p>豆包、DeepSeek 你可能早就用过，很多还是免费的。可是公司里接单、出图、跟项目这些赚钱的活，还是靠几个老员工撑着。</p>
-    <div class="card">
-      <p>举个例子：客户发来询盘，问“上次那款收纳盒，一箱装几个、什么价”。你把这句话丢给豆包，它能回吗？<strong>回不了。</strong>因为它不知道：</p>
-      <ul class="dots">
-        <li>这款货上次是哪家工厂做的，规格写在哪份资料里；</li>
-        <li>这个客户以前报过什么价，多少钱以下业务员能自己做主；</li>
-        <li>回复要先给谁看过，才能发出去。</li>
-      </ul>
+  <section id="value">
+    <div class="eyebrow">01 · 公司价值</div>
+    <h2>先说清楚：什么是公司价值？</h2>
+    <p class="big">公司价值 = <em>能持续赚到的钱</em></p>
+    <div class="tri">
+      <div class="card"><h3>收入</h3><p style="margin:0">多接单、多成交</p><span class="tag g">开源</span></div>
+      <div class="card"><h3>成本</h3><p style="margin:0">少花冤枉钱、少出错、少损失</p><span class="tag b">节流</span></div>
+      <div class="card"><h3>持续</h3><p style="margin:0">客户、资料、经验留在公司，不跟着人走</p><span class="tag o">稳得住</span></div>
     </div>
-    <div class="highlight"><strong>工具不缺，缺的是有人把它落到你的业务里。</strong></div>
+    <div class="highlight">说白了，老板关心的就三件事：<strong>钱进来多少，花出去多少，明年还能不能这样赚。</strong></div>
   </section>
 
-  <section id="what">
-    <h2><span class="num">2</span>我们卖的不是 AI 工具，是 AI 落地解决方案</h2>
+  <section id="relation">
+    <div class="eyebrow">02 · 概念关系</div>
+    <h2>开源节流、降本增效，是什么关系？</h2>
+    <div class="ladder">
+      <div class="rung"><div class="lv">目标</div><div class="nm">公司价值</div><div>持续赚钱</div></div>
+      <div class="rung"><div class="lv">结果</div><div class="nm">开源节流</div><div>收入多了，成本少了，是看得见的钱</div></div>
+      <div class="rung"><div class="lv">手段</div><div class="nm">降本增效</div><div>同样的人和时间，做更多、更好的事</div></div>
+      <div class="rung"><div class="lv">工具</div><div class="nm">AI</div><div>豆包、DeepSeek 等</div></div>
+    </div>
+    <div class="highlight"><strong>效率提高了，钱却没多赚、也没少花，就不算创造价值。</strong><br>买 AI 工具，最多停在“工具”这一层；让它一路落到“钱”上，靠的是落地。所以我们做的每一件事，都要算到钱上。</div>
+  </section>
+
+  <section id="gap">
+    <div class="eyebrow">03 · 问题</div>
+    <h2>AI 工具早就有了，为什么没变成你公司的价值？</h2>
+    <p>客户发来询盘：“上次那款收纳盒，一箱装几个、什么价？”丢给豆包，它回不了。因为中间缺了三步：</p>
+    <ol class="gaps">
+      <li><h3>不懂你的业务</h3>你的产品、报价、客户资料，它一样都没见过。</li>
+      <li><h3>不在你的流程里</h3>谁来做、谁来审、谁拍板，它不知道。</li>
+      <li><h3>没人算账</h3>用了多少次，不等于多赚了多少钱。</li>
+    </ol>
+    <p class="principle">这三步，就是“落地”。</p>
+  </section>
+
+  <section id="solution">
+    <div class="eyebrow">04 · 我们的定位</div>
+    <h2>我们卖的不是 AI 工具，是 AI 落地解决方案</h2>
     <table>
       <thead><tr><th></th><th>买一个 AI 工具</th><th>找我们做落地</th></tr></thead>
       <tbody>
-        <tr><td>你拿到什么</td><td>一个账号，自己摸索</td><td><strong>一套在你公司跑起来的 AI 助理，你的人直接用</strong></td></tr>
-        <tr><td>从哪里做起</td><td>你自己想办法</td><td><strong>我们上门摸清你的业务，从接单、出图、交付这些赚钱的环节做起</strong></td></tr>
+        <tr><td>你拿到什么</td><td>一个账号，自己摸索</td><td><strong>一套在你公司跑起来的 AI 助手和 AI 团队，你的人直接用</strong></td></tr>
+        <tr><td>从哪里做起</td><td>你自己想办法</td><td><strong>从最能见到钱的地方做起：找客户、促成交、老板的时间</strong></td></tr>
         <tr><td>按谁的做法</td><td>你去适应工具</td><td><strong>照你公司现有的规矩、流程和分工来搭</strong></td></tr>
-        <tr><td>用不好怎么办</td><td>没人管</td><td><strong>有固定的人跟进，每个月按你的做法调整一次</strong></td></tr>
+        <tr><td>用不好怎么办</td><td>没人管</td><td><strong>有固定的人跟进，按你的做法持续调整</strong></td></tr>
         <tr><td>最后看什么</td><td>用了多少次</td><td><strong>帮你多接了多少单、省了多少钱</strong></td></tr>
       </tbody>
     </table>
   </section>
 
-  <section id="cases">
-    <h2><span class="num">3</span>帮你开源节流：从三个核心环节做起</h2>
-    <div class="ks">
-      <div class="k open"><span class="kt">开源</span><h3>接单</h3><p>回得快、报得准，单子接得住</p></div>
-      <div class="k save"><span class="kt">节流</span><h3>出图</h3><p>工程师的时间花在设计上，不花在杂活上</p></div>
-      <div class="k save"><span class="kt">节流</span><h3>交付</h3><p>扯皮时拿得出证据，尾款不用再让</p></div>
-    </div>
-    <div class="card">
-      <div class="case-title"><span class="ic">单</span><span class="kt sm open">开源</span><h3 style="margin:0">接单：客户问一句，业务马上答得准</h3></div>
-      <div class="ba">
-        <div class="before"><b>以前</b>客户问一款旧货的规格和价钱，业务在几万份资料里翻半天，还经常报错。</div>
-        <div class="after"><b>以后</b>业务用大白话问一句，AI 把答案和原文那一页一起找出来，拍歪的照片、扫描件上的字也认得。询盘来了，AI 先把回复起草好，业务看一眼再发。</div>
+  <section id="forms">
+    <div class="eyebrow">05 · 怎么创造价值</div>
+    <h2>AI 落地怎么创造价值：两种形态</h2>
+    <div class="forms">
+      <div class="card">
+        <h3>AI 团队<span class="pill g">开源</span></h3>
+        <p>几个 AI 分工协作，跑完一整条业务流程。</p>
+        <p style="margin:0">同样的销售，跟进更多客户、成交更多单。</p>
+        <div class="rep">代表方案：<strong>AI 获客成交团队</strong></div>
       </div>
-      <p class="acct"><strong>这笔账：</strong>客户问了没人及时答、报错了价，单子就跑了。回得快、报得准，单子才接得住。</p>
-      <p class="note" style="margin:8px 0 0"><strong style="color:var(--brand)">按你的规矩办：</strong>底价只有老板看得到；多少钱以下业务员能做主；对外回复一律人看过才发。</p>
-    </div>
-    <div class="card">
-      <div class="case-title"><span class="ic">图</span><span class="kt sm save">节流</span><h3 style="margin:0">出图：工程师只管设计，杂活交给 AI</h3></div>
-      <div class="ba">
-        <div class="before"><b>以前</b>旧图找不到就重画；画完还要花大量时间出工程图、BOM、下料单；老工程师一走，经验也带走了。</div>
-        <div class="after"><b>以后</b>新来的工程师一句话找出相似的旧图。工程师把 3D 画好，AI 帮着出工程图、BOM 和下料单，工程师检查签字就行。</div>
+      <div class="card">
+        <h3>AI 助手<span class="pill b">节流</span></h3>
+        <p>一个人配一个助手，帮他把手上的事办完。</p>
+        <p style="margin:0">把老板和骨干的时间省下来，用在拍板和见客户上。</p>
+        <div class="rep">代表方案：<strong>老板助理</strong></div>
       </div>
-      <p class="acct"><strong>这笔账：</strong>工程师的时间省下来做设计，同样的人能接更多单；新人上手快，老工程师走了，经验还留在公司。</p>
-      <p class="note" style="margin:8px 0 0"><strong style="color:var(--brand)">按你的规矩办：</strong>用你厂里的图框和格式；BOM 按你在用的 ERP 格式出；工程师签字才算数。</p>
     </div>
-    <div class="card">
-      <div class="case-title"><span class="ic">项</span><span class="kt sm save">节流</span><h3 style="margin:0">交付：项目资料不再散在微信群里</h3></div>
-      <div class="ba">
-        <div class="before"><b>以前</b>工地照片、语音、送货单都在群里。业主一扯皮，翻一晚都找不到证据，最后只能让掉几万块尾款。</div>
-        <div class="after"><b>以后</b>资料按项目自动归好。问一句“那个项目的防水哪天试的水”，照片和原话就翻出来，谁、几时发的，一清二楚。</div>
-      </div>
-      <p class="acct"><strong>这笔账：</strong>扯皮时拿得出证据，几万块的尾款不用再让。</p>
-      <p class="note" style="margin:8px 0 0"><strong style="color:var(--brand)">按你的规矩办：</strong>按你现在的项目和客户来分；每个项目只有相关的人看得到。</p>
+    <p class="principle">一条原则：AI 跑流程，人做审核和决策。</p>
+    <p class="note" style="text-align:center;margin-top:10px">两种形态也都让公司稳得住：资料、规矩和经验沉淀在公司里，不跟着人走。</p>
+  </section>
+
+  <section id="grip1">
+    <div class="eyebrow">06 · 抓手一</div>
+    <h2>AI 获客成交团队（邮件营销）<span class="pill g">开源</span></h2>
+    <p><strong>解决什么：</strong>想找新客户，展会贵、平台抽佣；业务员一天发不了几封开发信，客户回了也跟不上。</p>
+    <div class="flow"><span>找客户</span><i>→</i><span>发邮件</span><i>→</i><span>接住回复</span><i>→</i><span>判断需求</span><i>→</i><span>商务洽谈</span><i>→</i><span>签单收款</span></div>
+    <h3>5 个 AI 助手分工跑流程</h3>
+    <div class="team">
+      <div class="bot"><b>产品助理</b><p>把产品用途、场景、报价单整理成资料库，报价有依据</p></div>
+      <div class="bot"><b>找客户助理</b><p>按你的目标找客户名单和邮箱；回复后打分分级（A / B / C）</p></div>
+      <div class="bot"><b>邮件助理</b><p>批量发信、收信分类、7 天回访</p></div>
+      <div class="bot"><b>售前助理</b><p>按模板起草回复和报价，退回就重写</p></div>
+      <div class="bot"><b>项目助理</b><p>记录需求、约会议、跟进审批、跟踪订单和回款</p></div>
     </div>
-    <div class="more">不同行业，我们从不同的环节做起：工厂和设备厂先从<strong>图纸和报价</strong>开始，外贸和电商先从<strong>询盘</strong>开始，工程装修先从<strong>项目资料</strong>开始。</div>
+    <h3>人只做审核和决策</h3>
+    <div class="human"><strong>销售：</strong>每一封回复客户的邮件，看过才发；确认报价。<br><strong>工程师：</strong>判断能不能做、值不值得做。<br><strong>老板：</strong>大额和让价审批、签合同。</div>
+    <div class="human" style="border-left-color:var(--accent)"><strong>说好的时间：</strong>回复草稿当天交给销售；首次回复客户不超过 24 小时；A 级线索当天评估，B 级 3 天内评估。</div>
+    <p class="acct"><strong>这笔账：</strong>发信约 7 元 / 千封，10 万封约 700 元。目标客户名单由我们筛选，发信域名、独立站、回复模板和部署都由我们准备。</p>
+  </section>
+
+  <section id="grip2">
+    <div class="eyebrow">07 · 抓手二</div>
+    <h2>老板助理<span class="pill b">节流 · 管得住</span></h2>
+    <p><strong>解决什么：</strong>老板一人多岗，报价、客户、员工、账目都要过问。问一句进展要找好几个人，资料散在各处，自己的时间全耗在找东西和催进度上。</p>
+    <table>
+      <thead><tr><th>能力</th><th>老板这样用</th></tr></thead>
+      <tbody>
+        <tr><td>找得到</td><td>“那个客户上次报的什么价？”一句话找到，并告诉你出自哪份文件</td></tr>
+        <tr><td>汇得起</td><td>各部门、各项目的进展，一句话汇成日报、周报，要你拍板的事排在最前</td></tr>
+        <tr><td>写得像你</td><td>按你的口吻起草邮件、方案、通知，改两笔就能发</td></tr>
+        <tr><td>按时跟进</td><td>每周一自动出周报；合同到期、回款逾期、待批事项，到点提醒</td></tr>
+      </tbody>
+    </table>
+    <div class="human" style="margin-top:16px"><strong>怎么服务：</strong>第一个月了解你的业务，搭好 3 个最常用的工作；之后每周跟进一次，按你的做法调整。<br><strong>不做什么：</strong>不替你和客户沟通，不替你做决定。</div>
+    <p class="acct"><strong>这笔账：</strong>老板的时间是公司最贵的成本。把找资料、汇进度的时间省下来，用在拍板和见客户上。</p>
+  </section>
+
+  <section id="expand">
+    <div class="eyebrow">08 · 扩展</div>
+    <h2>从抓手到全公司</h2>
+    <p>两个抓手跑通以后，再按行业把 AI 落到更多核心环节：</p>
+    <table>
+      <thead><tr><th>环节</th><th>以前</th><th>以后</th></tr></thead>
+      <tbody>
+        <tr><td>接单 <span class="pill g">开源</span></td><td>客户问旧货规格和价钱，业务翻半天还报错</td><td>问一句，答案和原文一起找出来；回复先起草好</td></tr>
+        <tr><td>出图 <span class="pill b">节流</span></td><td>旧图找不到重画；BOM、下料单耗工时</td><td>工程师画好 3D，AI 帮着出工程图、BOM、下料单</td></tr>
+        <tr><td>交付 <span class="pill b">节流</span></td><td>扯皮时证据散在微信群，尾款只能让</td><td>资料按项目归好，问一句照片和原话就翻出来</td></tr>
+      </tbody>
+    </table>
   </section>
 
   <section id="safe">
-    <h2><span class="num">4</span>为什么可以放心交给我们</h2>
+    <div class="eyebrow">09 · 放心</div>
+    <h2>为什么可以放心交给我们</h2>
     <table>
       <thead><tr><th>你担心的</th><th>我们的做法</th></tr></thead>
       <tbody>
         <tr><td>资料放在哪里</td><td>机器放在你公司里，图纸、报价都存在你自己的机器上</td></tr>
         <tr><td>会不会很难用</td><td>插上网线就能用，设置和维护都由我们来，你的人不用学电脑</td></tr>
         <tr><td>谁能看到什么</td><td>每个人只看得到自己该看的，比如设计师看不到报价底价</td></tr>
+        <tr><td>出错了怎么办</td><td>结论都标明出处，可以核对；对外发出的东西都要人看过</td></tr>
         <tr><td>你们不做了怎么办</td><td>合同写明：我们停止服务，系统和资料都留给你</td></tr>
       </tbody>
     </table>
   </section>
 
   <section id="start">
-    <h2><span class="num">5</span>怎么开始</h2>
+    <div class="eyebrow">10 · 合作</div>
+    <h2>怎么开始</h2>
     <ol class="start">
-      <li><h3>用你自己的文件当场试</h3>我们带机器上门，用你公司的真实资料，你出题，当场看结果。</li>
-      <li><h3>先落地一个环节</h3>挑最头疼的一件事，先试 3 个月。</li>
-      <li><h3>算得过账再加</h3>试点结束一起算账：多接了多少单、省了多少工时，算得过再把其他环节搬上来。</li>
+      <li><h3>用你自己的资料当场试</h3>你出题，当场看结果。</li>
+      <li><h3>先上一个抓手，试 3 个月</h3>想多接单，从 AI 获客成交团队开始；老板最忙，从老板助理开始。</li>
+      <li><h3>算得过账再扩展</h3>多接了多少单、省了多少时间，算得过再落到更多环节。</li>
     </ol>
     <p class="quote">你自己能用好 AI，就不用找我们；用不起来，才是我们的作用。</p>
   </section>
