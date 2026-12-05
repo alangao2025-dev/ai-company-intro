@@ -76,7 +76,15 @@
   ol.start li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;counter-increment:n}
   ol.start li::before{content:counter(n);display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:8px}
   .quote{text-align:center;font-size:20px;font-weight:700;color:var(--brand);margin:28px 0 0}
-  @media (max-width:600px){.ba{grid-template-columns:1fr}}
+  .ks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px}
+  .k{border-radius:14px;padding:18px 20px;border:1px solid var(--line);background:#fff}
+  .k h3{margin:8px 0 4px}.k p{margin:0;color:var(--muted);font-size:15px}
+  .k.open{border-top:4px solid #16a34a}.k.save{border-top:4px solid var(--brand)}
+  .kt{display:inline-block;font-size:13px;font-weight:700;color:#fff;border-radius:6px;padding:1px 10px}
+  .open .kt,.kt.open{background:#16a34a}.save .kt,.kt.save{background:var(--brand)}
+  .kt.sm{flex-shrink:0}
+  .acct{margin:12px 0 0;background:#ecfdf3;border-radius:8px;padding:10px 14px;font-size:15px;color:#14532d}
+  @media (max-width:600px){.ba{grid-template-columns:1fr}.ks{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -85,7 +93,7 @@
   <div class="wrap">
     <span class="tag">【公司名称】· 公司介绍</span>
     <h1>我们卖的不是 AI 工具，<br>是 AI 落地解决方案。</h1>
-    <p>豆包、DeepSeek 这些工具人人都有。我们从接单、出图、交付这些赚钱的环节做起，把 AI 变成你公司的生产力。</p>
+    <p>豆包、DeepSeek 这些工具人人都有。我们把 AI 落到你公司接单、出图、交付这些核心环节里，帮你<strong style="color:#ffc95c">开源节流</strong>：多接单，少花冤枉钱。</p>
   </div>
 </header>
 
@@ -93,7 +101,7 @@
   <div class="wrap">
     <a href="#why">为什么没用起来</a>
     <a href="#what">工具 vs 落地</a>
-    <a href="#cases">三个核心环节</a>
+    <a href="#cases">开源节流</a>
     <a href="#safe">为什么放心</a>
     <a href="#start">怎么开始</a>
     <a href="#contact">联系我们</a>
@@ -125,35 +133,44 @@
         <tr><td>从哪里做起</td><td>你自己想办法</td><td><strong>我们上门摸清你的业务，从接单、出图、交付这些赚钱的环节做起</strong></td></tr>
         <tr><td>按谁的做法</td><td>你去适应工具</td><td><strong>照你公司现有的规矩、流程和分工来搭</strong></td></tr>
         <tr><td>用不好怎么办</td><td>没人管</td><td><strong>有固定的人跟进，每个月按你的做法调整一次</strong></td></tr>
+        <tr><td>最后看什么</td><td>用了多少次</td><td><strong>帮你多接了多少单、省了多少钱</strong></td></tr>
       </tbody>
     </table>
   </section>
 
   <section id="cases">
-    <h2><span class="num">3</span>从你最赚钱的三个环节做起</h2>
+    <h2><span class="num">3</span>帮你开源节流：从三个核心环节做起</h2>
+    <div class="ks">
+      <div class="k open"><span class="kt">开源</span><h3>接单</h3><p>回得快、报得准，单子接得住</p></div>
+      <div class="k save"><span class="kt">节流</span><h3>出图</h3><p>工程师的时间花在设计上，不花在杂活上</p></div>
+      <div class="k save"><span class="kt">节流</span><h3>交付</h3><p>扯皮时拿得出证据，尾款不用再让</p></div>
+    </div>
     <div class="card">
-      <div class="case-title"><span class="ic">单</span><h3 style="margin:0">接单：客户问一句，业务马上答得准</h3></div>
+      <div class="case-title"><span class="ic">单</span><span class="kt sm open">开源</span><h3 style="margin:0">接单：客户问一句，业务马上答得准</h3></div>
       <div class="ba">
         <div class="before"><b>以前</b>客户问一款旧货的规格和价钱，业务在几万份资料里翻半天，还经常报错。</div>
         <div class="after"><b>以后</b>业务用大白话问一句，AI 把答案和原文那一页一起找出来，拍歪的照片、扫描件上的字也认得。询盘来了，AI 先把回复起草好，业务看一眼再发。</div>
       </div>
-      <p class="note" style="margin:12px 0 0"><strong style="color:var(--brand)">按你的规矩办：</strong>底价只有老板看得到；多少钱以下业务员能做主；对外回复一律人看过才发。</p>
+      <p class="acct"><strong>这笔账：</strong>客户问了没人及时答、报错了价，单子就跑了。回得快、报得准，单子才接得住。</p>
+      <p class="note" style="margin:8px 0 0"><strong style="color:var(--brand)">按你的规矩办：</strong>底价只有老板看得到；多少钱以下业务员能做主；对外回复一律人看过才发。</p>
     </div>
     <div class="card">
-      <div class="case-title"><span class="ic">图</span><h3 style="margin:0">出图：工程师只管设计，杂活交给 AI</h3></div>
+      <div class="case-title"><span class="ic">图</span><span class="kt sm save">节流</span><h3 style="margin:0">出图：工程师只管设计，杂活交给 AI</h3></div>
       <div class="ba">
         <div class="before"><b>以前</b>旧图找不到就重画；画完还要花大量时间出工程图、BOM、下料单；老工程师一走，经验也带走了。</div>
         <div class="after"><b>以后</b>新来的工程师一句话找出相似的旧图。工程师把 3D 画好，AI 帮着出工程图、BOM 和下料单，工程师检查签字就行。</div>
       </div>
-      <p class="note" style="margin:12px 0 0"><strong style="color:var(--brand)">按你的规矩办：</strong>用你厂里的图框和格式；BOM 按你在用的 ERP 格式出；工程师签字才算数。</p>
+      <p class="acct"><strong>这笔账：</strong>工程师的时间省下来做设计，同样的人能接更多单；新人上手快，老工程师走了，经验还留在公司。</p>
+      <p class="note" style="margin:8px 0 0"><strong style="color:var(--brand)">按你的规矩办：</strong>用你厂里的图框和格式；BOM 按你在用的 ERP 格式出；工程师签字才算数。</p>
     </div>
     <div class="card">
-      <div class="case-title"><span class="ic">项</span><h3 style="margin:0">交付：项目资料不再散在微信群里</h3></div>
+      <div class="case-title"><span class="ic">项</span><span class="kt sm save">节流</span><h3 style="margin:0">交付：项目资料不再散在微信群里</h3></div>
       <div class="ba">
         <div class="before"><b>以前</b>工地照片、语音、送货单都在群里。业主一扯皮，翻一晚都找不到证据，最后只能让掉几万块尾款。</div>
         <div class="after"><b>以后</b>资料按项目自动归好。问一句“那个项目的防水哪天试的水”，照片和原话就翻出来，谁、几时发的，一清二楚。</div>
       </div>
-      <p class="note" style="margin:12px 0 0"><strong style="color:var(--brand)">按你的规矩办：</strong>按你现在的项目和客户来分；每个项目只有相关的人看得到。</p>
+      <p class="acct"><strong>这笔账：</strong>扯皮时拿得出证据，几万块的尾款不用再让。</p>
+      <p class="note" style="margin:8px 0 0"><strong style="color:var(--brand)">按你的规矩办：</strong>按你现在的项目和客户来分；每个项目只有相关的人看得到。</p>
     </div>
     <div class="more">不同行业，我们从不同的环节做起：工厂和设备厂先从<strong>图纸和报价</strong>开始，外贸和电商先从<strong>询盘</strong>开始，工程装修先从<strong>项目资料</strong>开始。</div>
   </section>
@@ -176,7 +193,7 @@
     <ol class="start">
       <li><h3>用你自己的文件当场试</h3>我们带机器上门，用你公司的真实资料，你出题，当场看结果。</li>
       <li><h3>先落地一个环节</h3>挑最头疼的一件事，先试 3 个月。</li>
-      <li><h3>好用再加</h3>试出效果，再把其他环节搬上来。</li>
+      <li><h3>算得过账再加</h3>试点结束一起算账：多接了多少单、省了多少工时，算得过再把其他环节搬上来。</li>
     </ol>
     <p class="quote">你自己能用好 AI，就不用找我们；用不起来，才是我们的作用。</p>
   </section>
