@@ -137,6 +137,21 @@
   .bot.mate b{color:#9a5b00}
   .bot.mate span{display:inline-block;margin-top:6px;font-size:12px;color:#6b5320;background:#fdecc8;border-radius:6px;padding:1px 8px}
   @media (max-width:800px){.tri3{grid-template-columns:1fr}}
+
+  .loop{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+  .loop .st{display:flex;flex-direction:column;gap:6px}
+  .loop .sh{background:var(--brand);color:#fff;font-weight:700;text-align:center;padding:8px;clip-path:polygon(0 0,90% 0,100% 50%,90% 100%,0 100%,10% 50%)}
+  .loop .st:first-child .sh{clip-path:polygon(0 0,90% 0,100% 50%,90% 100%,0 100%)}
+  .loop span{background:#fff;border:1px dashed #c9ced8;border-radius:8px;padding:6px 8px;font-size:13px;text-align:center;color:var(--muted)}
+  .loop span.live{border:1px solid #16a34a;background:#ecfdf3;color:#14532d;font-weight:700}
+  .tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+  .tcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .tcard .th{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+  .tcard .th b{font-size:17px}.tcard .pill{margin:0;white-space:nowrap}
+  .tcard ul{margin:0 0 8px;padding-left:18px;font-size:14px;color:#4b5563}
+  .tcard li{margin:2px 0}
+  .tcard .who{margin:0;font-size:14px}.tcard .fit{margin:4px 0 0;font-size:12px;color:#6b5320}
+  @media (max-width:800px){.loop{grid-template-columns:1fr}.loop .sh{clip-path:none;border-radius:8px}}
 </style>
 </head>
 <body>
@@ -156,7 +171,7 @@
     <a href="#gap">为什么没用起来</a>
     <a href="#solution">落地解决方案</a>
     <a href="#forms">三种形态</a>
-    <a href="#grip1">抓手一：获客成交</a>
+    <a href="#grip1">抓手一：AI 团队</a>
     <a href="#grip2">抓手二：司徒</a>
     <a href="#grip3">抓手三：AI 搭档</a>
     <a href="#price">价格</a>
@@ -241,8 +256,8 @@
         <div class="lvl">一条流程</div>
         <h3>AI 团队<span class="pill g">开源</span></h3>
         <p>几个 AI 分工协作，跑完一整条业务流程。</p>
-        <p style="margin:0">同样的销售，跟进更多客户、成交更多单。</p>
-        <div class="rep">我们的产品：<strong>AI 获客成交团队</strong></div>
+        <p style="margin:0">同样的人，跟进更多客户、成交更多单。</p>
+        <div class="rep">我们的产品：<strong>AI 获客成交团队等</strong></div>
       </div>
     </div>
     <p class="principle">一条原则：AI 跑流程，人做审核和决策。</p>
@@ -265,6 +280,25 @@
     <div class="human"><strong>销售：</strong>每一封回复客户的邮件，看过才发；确认报价。<br><strong>工程师：</strong>判断能不能做、值不值得做。<br><strong>老板：</strong>大额和让价审批、签合同。</div>
     <div class="human" style="border-left-color:var(--accent)"><strong>说好的时间：</strong>回复草稿当天交给销售；首次回复客户不超过 24 小时；A 级线索当天评估，B 级 3 天内评估。</div>
     <p class="acct"><strong>价格：</strong>发信约 7 元 / 千封，10 万封约 700 元。目标客户名单由我们筛选，发信域名、独立站、回复模板和部署都由我们准备。</p>
+  
+    <h3 style="margin-top:32px">AI 团队家族：一条生意主线，每段配一支 AI 团队</h3>
+    <p><strong>生意主线：获客 → 成交 → 交付 → 回款 → 复购。</strong>钱就是沿着这条线进来的，哪一段卡住，钱就少一块。</p>
+    <div class="loop">
+      <div class="st"><div class="sh">获客</div><span class="live">AI 获客成交团队 · 已上线</span><span>内容获客团队</span><span>招投标团队</span></div>
+      <div class="st"><div class="sh">成交</div><span>询盘接单团队</span></div>
+      <div class="st"><div class="sh">交付</div><span>订单交付团队</span></div>
+      <div class="st"><div class="sh">回款</div><span>回款团队</span></div>
+      <div class="st"><div class="sh">复购</div><span>老客复购团队</span></div>
+    </div>
+    <p class="note" style="margin-top:14px">以下团队规划中，可预约共建：用你公司的真实业务一起打磨，先用先受益。</p>
+    <div class="tgrid">
+      <div class="tcard"><div class="th"><b>内容获客团队</b><span class="pill g">开源</span></div><ul><li>选题专员：按你的行业和客户找选题</li><li>文案专员：写短视频脚本和图文</li><li>发布专员：多平台定时发布</li><li>线索专员：收集评论和私信，分级转给销售</li></ul><p class="who"><strong>人：</strong>出镜实拍、审稿</p><p class="fit">适合：想在视频号、抖音、小红书找客户的工厂、装修公司</p></div>
+      <div class="tcard"><div class="th"><b>招投标团队</b><span class="pill g">开源</span></div><ul><li>标讯专员：每天找匹配的招标</li><li>背调专员：查业主工商、法院、被执行人信息，看会不会欠钱</li><li>标书专员：整理资质，出标书初稿</li><li>进度专员：截止日、答疑、开标提醒</li></ul><p class="who"><strong>人：</strong>决定投不投、定报价</p><p class="fit">适合：工程、设备、服务类公司</p></div>
+      <div class="tcard"><div class="th"><b>询盘接单团队</b><span class="pill g">开源</span></div><ul><li>接待专员：平台、独立站、邮件询盘统一接住、分级</li><li>产品专员：查规格和样品资料</li><li>报价专员：按你的报价规矩起草报价</li><li>跟进专员：没回复的客户按节奏跟进</li></ul><p class="who"><strong>人：</strong>审核后发出、批价</p><p class="fit">适合：外贸、B2B 工厂</p></div>
+      <div class="tcard"><div class="th"><b>订单交付团队</b><span class="pill o">节流 · 稳得住</span></div><ul><li>订单专员：订单录入，生成生产和采购清单</li><li>跟单专员：排产、物料、交期提醒</li><li>单据专员：出货单、装箱单、报关资料</li><li>物流专员：物流跟踪、签收确认</li></ul><p class="who"><strong>人：</strong>排产决策、品质放行</p><p class="fit">适合：工厂、外贸</p></div>
+      <div class="tcard"><div class="th"><b>回款团队</b><span class="pill b">节流 · 保现金流</span></div><ul><li>对账专员：按合同和出货生成对账单</li><li>开票专员：开票提醒和核对</li><li>催款专员：到期前提醒、逾期催款函草稿，该升级时提醒老板</li></ul><p class="who"><strong>人：</strong>财务确认、老板决定怎么催</p><p class="fit">适合：账期长的工厂、工程公司</p></div>
+      <div class="tcard"><div class="th"><b>老客复购团队</b><span class="pill g">开源</span></div><ul><li>客户专员：按多久没下单、买过什么给客户分层</li><li>回访专员：交付后回访，收集反馈</li><li>推荐专员：按客户历史推荐新品、提醒补货</li></ul><p class="who"><strong>人：</strong>定优惠和话术</p><p class="fit">适合：有老客户、能复购的工厂和贸易公司</p></div>
+    </div>
   </section>
 
   <section id="grip2">
